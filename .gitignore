@@ -1,0 +1,10 @@
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+# temp public for build
+docs/.vitepress/public/
+docs/public/healthy/
+docs/public/pdf/
+# local workspace data & stray backup dir
+.workbuddy/
+--2/
